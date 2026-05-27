@@ -1,0 +1,6 @@
+@TrunkApi_HostAddress = http://localhost:5248
+
+GET {{TrunkApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

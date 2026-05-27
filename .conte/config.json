@@ -1,0 +1,32 @@
+{
+  "version": "0.1.0",
+  "workflow": "trunk",
+  "git": {
+    "mainBranch": "main"
+    ,"mapping": {
+      "main": "main"
+    }
+  },
+  "commit": {
+    "scopeRequired": true,
+    "scopePattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+  },
+  "breakingChange": {
+    "mode": "manual-command",
+    "nextBump": null
+  },
+  "hooks": {
+    "enabled": true,
+    "path": ".conte/hooks"
+    ,"installed": [
+      "commit-msg",
+      "pre-push",
+      "prepare-commit-msg",
+      "pre-commit"
+    ]
+  },
+  "release": {
+    "tagPrefix": "v",
+    "changelogFile": "CHANGELOG.md"
+  }
+}
